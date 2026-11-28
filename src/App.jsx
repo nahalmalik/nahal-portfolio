@@ -311,6 +311,22 @@ function App() {
     return () => observer.disconnect()
   }, [])
 
+  useEffect(() => {
+    if (!menuOpen) return
+
+    const previousOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    const closeOnEscape = (event) => {
+      if (event.key === 'Escape') setMenuOpen(false)
+    }
+    window.addEventListener('keydown', closeOnEscape)
+
+    return () => {
+      document.body.style.overflow = previousOverflow
+      window.removeEventListener('keydown', closeOnEscape)
+    }
+  }, [menuOpen])
+
   const scrollTo = (item) => {
     document.getElementById(item.toLowerCase().replaceAll(' ', '-'))?.scrollIntoView({ behavior: 'smooth' })
     setMenuOpen(false)
@@ -354,7 +370,7 @@ function App() {
           <span className="brand-mark">N</span>
           <span className="brand-name">NAHAL<br />BINTE IMRAN</span>
         </button>
-        <nav id="primary-navigation" className={`nav-links ${menuOpen ? 'open' : ''}`} aria-label="Primary navigation">
+        <nav id="desktop-navigation" className="nav-links desktop-navigation" aria-label="Primary navigation">
           {navItems.map((item) => (
             <button key={item} className={activeSection === item ? 'active' : ''} aria-current={activeSection === item ? 'page' : undefined} onClick={() => scrollTo(item)}>
               {item}
@@ -366,6 +382,33 @@ function App() {
           {menuOpen ? <X /> : <Menu />}
         </button>
       </header>
+      <div
+        className={`mobile-menu-overlay${menuOpen ? ' is-open' : ''}`}
+        aria-hidden={!menuOpen}
+        inert={!menuOpen}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) setMenuOpen(false)
+        }}
+      >
+        <div className="mobile-menu-header">
+          <button className="brand mobile-menu-brand" onClick={() => scrollTo('Home')} aria-label="Back to top">
+            <span className="brand-mark">N</span>
+            <span className="brand-name">NAHAL<br />BINTE IMRAN</span>
+          </button>
+          <button className="mobile-menu-close" type="button" onClick={() => setMenuOpen(false)} aria-label="Close navigation menu">
+            <X />
+          </button>
+        </div>
+        <nav id="primary-navigation" className="mobile-menu-links" aria-label="Primary navigation">
+          {navItems.map((item, index) => (
+            <button key={item} className={activeSection === item ? 'active' : ''} aria-current={activeSection === item ? 'page' : undefined} onClick={() => scrollTo(item)}>
+              <span className="mobile-menu-number">{String(index + 1).padStart(2, '0')}</span>
+              <span>{item}</span>
+              <ArrowUpRight aria-hidden="true" />
+            </button>
+          ))}
+        </nav>
+      </div>
 
       <main>
         <section id="home" className="hero">
