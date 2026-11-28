@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="7600" viewBox="0 0 390 7600" fill="none">
+  <g stroke="#347fc5" stroke-opacity=".16" stroke-width="1">
+    <path d="M18 380h45l17-17h40m251 45h-42l-16 16h-46"/>
+    <path d="M12 1330h48l15 15h46m250-47h-40l-16 16h-54"/>
+    <path d="M20 2290h40l18-18h48m250 54h-48l-15-15h-45"/>
+    <path d="M14 3260h50l16 16h42m254-50h-38l-18 18h-50"/>
+    <path d="M18 4210h44l15-15h52m245 44h-45l-17 17h-46"/>
+    <path d="M12 5160h48l18 18h44m252-48h-43l-17 17h-45"/>
+    <path d="M18 6110h42l16-16h52m250 52h-44l-18 18h-42"/>
+    <path d="M36 363v38m-4 887v42m9 919v38m-3 924v42m6 904v40m-5 916v42m7 909v40"/>
+    <path d="M344 408v40m-5 881v38m7 922v44m-4 900v40m5 912v40m-6 910v42m8 900v38"/>
+  </g>
+  <g fill="#8bb4dd" fill-opacity=".12" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing=".8">
+    <text x="20" y="350">01 / interface</text>
+    <text x="257" y="420">const system =</text>
+    <text x="21" y="1300">function build()</text>
+    <text x="245" y="1288">return &lt;Layout /&gt;</text>
+    <text x="19" y="2260">deploy --region</text>
+    <text x="256" y="2318">async function</text>
+    <text x="19" y="3230">git status clean</text>
+    <text x="253" y="3218">services / ready</text>
+    <text x="20" y="4180">import { code }</text>
+    <text x="250" y="4240">return response</text>
+    <text x="18" y="5130">cloud / connected</text>
+    <text x="251" y="5188">secure by design</text>
+    <text x="20" y="6080">end / portfolio</text>
+    <text x="247" y="6140">status: available</text>
+  </g>
+  <g fill="#4a8cc7" fill-opacity=".24">
+    <circle cx="120" cy="363" r="2"/><circle cx="256" cy="437" r="2"/>
+    <circle cx="120" cy="1345" r="2"/><circle cx="245" cy="1330" r="2"/>
+    <circle cx="126" cy="2272" r="2"/><circle cx="256" cy="2333" r="2"/>
+    <circle cx="122" cy="3276" r="2"/><circle cx="253" cy="3236" r="2"/>
+    <circle cx="128" cy="4195" r="2"/><circle cx="250" cy="4257" r="2"/>
+    <circle cx="128" cy="5178" r="2"/><circle cx="251" cy="5205" r="2"/>
+    <circle cx="130" cy="6094" r="2"/><circle cx="247" cy="6158" r="2"/>
+  </g>
+</svg>

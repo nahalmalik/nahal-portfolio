@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="7200" viewBox="0 0 1440 7200" fill="none">
+  <defs>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#347fc5" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#1b4e8d" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#trace)" stroke-width="1" vector-effect="non-scaling-stroke">
+    <path d="M75 310h70l18-18h94m1002 44h-78l-22 22h-77"/>
+    <path d="M38 1180h48l28-28h82m1210 112h-96l-28 28h-65"/>
+    <path d="M70 2070h62l20-20h126m1107 82h-77l-26-26h-92"/>
+    <path d="M44 3010h95l28 28h76m1128-96h-64l-24 24h-112"/>
+    <path d="M80 3970h60l22-22h115m1115 108h-82l-26 26h-71"/>
+    <path d="M42 4960h78l24-24h98m1154 72h-91l-22 22h-87"/>
+    <path d="M76 5940h68l25-25h101m1105 105h-74l-28 28h-88"/>
+    <path d="M168 292v42m0 816v56m-30 844v52m38 868v45m-31 915v54m44 892v48m-24 903v51"/>
+    <path d="M1284 334v48m-44 850v54m38 853v53m-31 838v51m35 930v49m-37 878v50m31 911v54"/>
+  </g>
+  <g class="code-notes" fill="#8bb4dd" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="1.2">
+    <text x="74" y="286" opacity=".14">01 / interface</text>
+    <text x="1192" y="326" opacity=".12">const system =</text>
+    <text x="78" y="1155" opacity=".12">function build()</text>
+    <text x="1170" y="1125" opacity=".13">return &lt;Layout /&gt;</text>
+    <text x="78" y="2044" opacity=".12">deploy --region</text>
+    <text x="1172" y="2024" opacity=".12">async function</text>
+    <text x="82" y="2984" opacity=".12">git status clean</text>
+    <text x="1168" y="2890" opacity=".12">services / ready</text>
+    <text x="78" y="3944" opacity=".12">import { code }</text>
+    <text x="1180" y="4035" opacity=".12">return response</text>
+    <text x="82" y="4933" opacity=".12">cloud / connected</text>
+    <text x="1172" y="4900" opacity=".12">secure by design</text>
+    <text x="80" y="5915" opacity=".12">end / portfolio</text>
+    <text x="1170" y="6010" opacity=".12">status: available</text>
+  </g>
+  <g fill="#4a8cc7" opacity=".28">
+    <circle cx="257" cy="292" r="2"/><circle cx="1184" cy="358" r="2"/>
+    <circle cx="196" cy="1152" r="2"/><circle cx="1160" cy="1182" r="2"/>
+    <circle cx="278" cy="2050" r="2"/><circle cx="1143" cy="2132" r="2"/>
+    <circle cx="245" cy="3038" r="2"/><circle cx="1156" cy="2938" r="2"/>
+    <circle cx="255" cy="3948" r="2"/><circle cx="1138" cy="4082" r="2"/>
+    <circle cx="242" cy="4936" r="2"/><circle cx="1132" cy="5040" r="2"/>
+    <circle cx="271" cy="5915" r="2"/><circle cx="1138" cy="6048" r="2"/>
+  </g>
+</svg>
